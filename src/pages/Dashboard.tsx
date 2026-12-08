@@ -2,15 +2,11 @@ import {
   UsersRound,
   ClipboardList,
   MessageSquare,
-  BookOpen,
   Plus,
   ArrowUpRight,
-  CalendarDays,
-  Clock3,
   CheckCircle2,
   Circle,
   FileText,
-  Megaphone,
 } from "lucide-react";
 
 
@@ -348,7 +344,6 @@ const Dashboard = () => {
 };
 
 import type { LucideIcon } from "lucide-react";
-import { useSelector } from "react-redux";
 
 type SummaryCardProps = {
   title: string;

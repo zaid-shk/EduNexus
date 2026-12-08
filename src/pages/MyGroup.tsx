@@ -1,18 +1,13 @@
 import { useState } from "react";
-import { useDispatch } from "react-redux";
 import { useNavigate } from "react-router";
-import type { AppDispatch } from "../utils/redux/store/store";
-import { setActiveUrl } from "../utils/redux/store/slices/LinkSlice";
 
 import {
   Users,
   Plus,
-  ArrowUpRight,
   Database,
   GraduationCap,
   Code2,
   Cpu,
-  BookOpen,
   Braces,
   Clock,
   Image,

@@ -7,9 +7,7 @@ import {
   CalendarDays,
   ChevronDown,
   MoreVertical,
-  Users,
   ClipboardList,
-  AlertCircle,
 } from "lucide-react";
 
 type TaskStatus = "To Do" | "In Progress" | "Completed";
@@ -325,7 +323,7 @@ const Tasks = () => {
             {tasks
               .filter((task) => task.status !== "Completed")
               .slice(0, 4)
-              .map((task, index) => (
+              .map((task) => (
                 <div
                   key={task.id}
                   className="flex items-start gap-3 rounded-lg border border-slate-100 p-2.5"

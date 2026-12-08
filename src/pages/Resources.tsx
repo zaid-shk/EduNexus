@@ -4,7 +4,6 @@ import {
   Upload,
   FileText,
   File,
-  FileSpreadsheet,
   Presentation,
   MoreVertical,
   Download,
@@ -384,12 +383,7 @@ type FilterSelectProps = {
   onChange: (value: string) => void;
 };
 
-const FilterSelect = ({
-  label,
-  value,
-  options,
-  onChange,
-}: FilterSelectProps) => {
+({ label, value, options, onChange }: FilterSelectProps) => {
   return (
     <div className="flex min-w-0 items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2.5">
       <span className="shrink-0 text-[10px] text-slate-500">{label}</span>

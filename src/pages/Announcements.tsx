@@ -7,7 +7,6 @@ import {
   Download,
   ChevronRight,
   Bell,
-  Clock,
 } from "lucide-react";
 
 type AnnouncementCategory = "College" | "My Groups";

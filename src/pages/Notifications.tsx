@@ -7,7 +7,6 @@ import {
   CheckSquare,
   Megaphone,
   FileText,
-  CalendarDays,
   CheckCheck,
   MoreHorizontal,
   Circle,

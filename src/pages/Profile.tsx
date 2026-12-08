@@ -6,8 +6,6 @@ import {
   CheckSquare,
   FolderOpen,
   UsersRound,
-  CalendarDays,
-  Mail,
   Hash,
   ChevronRight,
   Building2,

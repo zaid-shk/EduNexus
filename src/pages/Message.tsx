@@ -3,7 +3,6 @@ import type { FormEvent } from "react";
 import {
   Search,
   Plus,
-  Users,
   FileText,
   MoreHorizontal,
   Paperclip,
