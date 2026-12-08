@@ -21,7 +21,7 @@ const Routers = () => {
     <div className="grid md:grid-cols-[0,1fr] lg:grid-cols-[256px_minmax(0,1fr)] h-screen w-full overflow-x-hidden">
       <Sidebar isOpen={isOpen} setIsOpen={setIsOpen} />
 
-      <div className="min-w-0 flex flex-col overflow-y-auto">
+      <div className="min-w-0 flex flex-col overflow-y-hidden">
         <Navbar setIsOpen={setIsOpen} />
 
         <main className="flex-1 overflow-y-auto bg-[#F7F8FC] p-5">

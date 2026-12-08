@@ -53,7 +53,9 @@ const Sidebar = ({ isOpen, setIsOpen }: Sidebarprop) => {
       {/* Mobile overlay */}
       {isOpen && (
         <div
-          onClick={() => setIsOpen(false)}
+          onClick={() => {
+            setIsOpen(false);
+          }}
           className="fixed inset-0 z-40 bg-black/40 md:hidden"
         />
       )}
